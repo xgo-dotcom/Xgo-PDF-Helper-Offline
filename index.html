@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xgo PDF Helper Offline v1000.0</title>
+<!-- icon embedded as base64 data URI so single-file preview shows it; icon.webp kept in package. AI-generated illustration. -->
+<link rel="icon" type="image/webp" href="data:image/webp;base64,UklGRkIfAABXRUJQVlA4IDYfAADQeACdASoAAQABPmEskkakIqGhKHObAIAMCWNuy2AJtVy2Jc6frp0H045SHh/KPe29K/ii9RvzP/t/6wvp+/0vqAf6TqbvQg6XT+0f9n0kev01F1lbpF+NzAPGDUp+dflLIezK+d2ov+S/0T/W8JmAn89/vPFt/C+oJwq1Az9HerJ/oeTb639gr9cP+5/hPbi9rfpeGzS+3kxL0vts9ihrbcJNarzWrKXfiwcW8zH7exFS9JNrbjealefjdHCZdPfTZ/2NZMCwF+f1VQqfW3VWOVpfo4Z5duRuGCsV62QUBmtBLiyttZrXwC2xEdwlq4eT7/INfHuXRtLioC0PKZM46JlS+UWaTSzHnIMPZ+3LnDfNgTPhAZx2JdPLd4QMvbVL3m72b3yF7J3P5XKd38IV93kDtkKpwn/p9hnU/31PbqeDMFIHngz5XezuQmk1AVRTWfA2O/tG33N9Qea1NC5Gyyxfyjf0P8CSQ7++abirUdV+sx8y9i71oUuDeXLdUGKdsbIHne6sQv4G0jGaevnKlwlMDRN3o2k/WlVF3Gou0B4ovzS+PryxjUf3S/APPGeX8bhMCSdBNgrWuSGta1NeAa4NL1alpDa0n13TJHl+sUk2XxIEEqleKhmlQi5fv2OXgoYSF9NlFWfhw2WbqWJ5Q/47dC4GXdJS6TuPcFar0diizfovhqKinCrY3W5BuuVmwpJf7zBMii2NKA3hXpM8J9UD8YdDwtcoLbNyULnhC7/9S3GWpeyvXeR59jBMRNXb//+db5m82bN88L/lui8R6qejiDpFP8VbFAplAIvfQtYKHo9GTgQlUVR6wptLnAtvmn9Tm/JItwIrxJnqUwCbtvYYAH5lqgyEtn4WCP5rMjNQerOkbmkj1IAcEHPKkQkIjihUiXxybzo5xhu1AACHrLFuwt8YDz7j+qpUeq0kPNnciCBfnmqQp/xG7IHCb/RrmN4er9jGO/kNDuDZbwG6VmtPby5E4SS1KDXBdK5ohvhKY0ukPBqIxphTEY+5BS7psPbHiuNiHGtsDpekeZg27jqqgOUQnk0M2D/shwGWKpcjJUo+W59J8/5kimizxxnoKcyC9X9/fKNx06auDgqCF6LhYoqAhIK50W2elIcrRafoXc/4XZkBdNPdMRIBQj3J7/v02lmvkP8wfRFJId4FHN5jcr8++HrNSf5hxNm+Q20AhcUt0gMgZrwMGLdyIniy79GK0BUi2KDP67HZ25/CsDOJlSomnfTFMmPJCOS4vLi76QMRZuHyaAQHVCMwTxWLCt7srEWQl6X22exQqAAA/v0Jx89aSHtG5xzfJJi77Hrtnz14MAQWwfMFxl8vkZosNAzdCZ/OZ9+E4EwacEaxuhpI8JWRhLfwq2uGMSPqXrV+8IDiP3zHiBNkof9potcq7a+cvNWvvb2YHhcdCyKkH4Kf6BH/dGm1WWlGo0pKKFqsuO8G3kXrbgizPq0UVgNYwOC20uxkxkQdSVfYuEDUk2U7qCn7RZuDhd1eUXi8QPI88oPdrUn3oFLvaxbquvMnTcnTBL3Faz6x+4wNfypaSSkVjzUEF1fbJ0wqLu5vo/opwt7KiuGS1VPp+6dwFcSFR9KtUqmj/Q57DXPTtZ5GgisosbO0tu8yMbIpIHu+aXSSEEy3dQDhlljxhFhNGLqf6/Qk0OtfLmc4EhqwweAzUcRLpqPHvJG2x+1KiSkglt/OZ1Fp0jZTXau/WRNpHBX+EXCoziI7agwfm/HuOalq6hkvNt584vd0aTM3G1nyTxacRdmju6hP55qGKIYagDbDPfKSG6fQY38Sf3IWTSJLYvfapJTDaiGA5BC78QdLgv8UZiyiPN8vHOKK2ylrg3hjR+VY+2bsQRB1BfQd9WGM73akW+kCLr9P2Ea2c34QByG1EOzbgORjmRqi34C3ipYXLYJzA+pkRGVP6YDORAWL3RXgP9PHUqfyRiyeiuiVxHtrgUXuL+hntjWAyfVdEJxv4ZSbqUJjzHGV0pc2M/czxpiorF5J2rcMJZHa32MqUAFxua4yPBJ+csoGl4B4J33x/xHRkrNRNhhpBveQaEda9wHSWR/+mgEtnyTCd7Ivgx6iX25OF4dp7IvDf4ixQwuT7KG/Giot+R80cXl7kujMZhGB0/z6De6CiDvF3nscF2bQn+rQSewyoqywcTqC2uHXPgUd6JMsVxGePDrifswJ4qPrDzw9Hqf3/ZwKF2ejz77ju4OAWZvQjJw7BRXQeUA5szXi9P/pwOeF5UVkDX+dfdE00c1NZCoLh+rdGw89KmoNAYs9mKqt5dsNn4HKVz4S6qnaNH/RCpeP9eRvhTiqTMscD3BHXow3SM7acKmqrdV44OQLDYMkOXK4Lej+bIaPGIJBiS2kNnKPBcdF55tYl8PeIvVzWeusKsFuH6bo9UOVIOl48j1xgdHdN9XVHMSkrrjx7DwlVJQRKq6AVSYn5lbeIsnz3PM4TrrMD4TpDa3g3cBuvs27P28/5MB1kJkH4m+YG4+ftDMnUu/ihcoKUZ4EJKJLw7+2htDDfoI5C/1Cvp9JNByGVbIxxthCFN5QIEY66Z3HjoUOr1nEPfsQuqJRhWuBohy2BYzPpeYpw0ynvg2zNk0Q3xG7wkkVqSyDfwywX8TWPk5t0Swke8CE4nxeuNndIo6QWXi/DzvNgMTjvMKQJdcU0MveDmeNakaVddnjUGjnKDoXmrZ+3Rf/KuW12Oc7NUlq7faVmsV/5hwqbKyXiQCusVLLCJEUXWebzSahb9wqw4t3+aW/6+D/15O5sdRp0/9NjvsoxB+oh2wMyPvLyqMZIcm8bSd6+XOsxuPhNRRJuNGfKFoanDfx5YMby6kY8lKmSI7GwEunh6hTi8b6LzFcBveMroJ11IY9j3siyYU/h+Itz29kwh2Yx2bl/+tVFYfGyym0gf4dPFMjmOaQJc1CPhjp/mTRORU93kUMu/7SSXXZibuk+1CUytGAkdO/35O8Y8Vkr+cPSm6KB9czV1Csp200GEU1I/WTzWpwv5vODJDaTe4YuO47TOJU9Ad1HwWltZk4EOfY/XwVsGSY7sRJH1qEGrtF/PKBChiTjxU4wd6ijhn/MxZlrpV1Zu4qFyl46RrRJw0VNwuprXh5Gn9gV4OMjWUtkx+Z2k4euXPfe8IcYuf/29/IhdJnvzBXHCPNC9X/MQlb8ir/7q4miqvC60uhC/ro927lF2LF2bMwtmJXTq9F7EDP84UQgqLsZb25mNvoje3RxgcyLp1YGiD8r+cu5KS4D4FgQlgkor4Kl+7pj8JO3IgPq/4ANopdbsBuX7pHGeFIjprrw/7snDRhXnM0ToU1dm++JstzTznvBm4RSNAv6AvTmj+Jp+Tvfvp/Z7VpDRbUARMpun4/Oxp3+4FhvnRoVIbfa6MFEDr6gBPDtN8RIK59/657euDBJnVYimCTtQJ3HCxE8w1fkakLvdHc/kisZScNB/+HX3RhKyFlIVHdu0oZHqYs6zBA5KDDlz3flPaPf57SCWYrx7eo4L3DUOxpXDi3YgJjWtwJGlg2v+JymRgKdJRmjDeRd5OT7gMReJRJov40In7OBmq1M0LafpDhf/DbZbOXzCkgtDi5GpNqAEtBpweKgH63+LJoPlN2/DhUEI+OtN3Xn9Jx4drKYYECWLzDHatCDO7xhr29Pjx2llyJY/W/fZ66oota87Gf5y3sNhmF7EGxTFGiL/oqawFb95PQGYc2t0PX8/8bA8fmOtBZYj+AIMSGSk3AlXT1I8WPKJ62/Lw6vpwmM74aD9VDqTdRfFPrsIwIRM27j4pXAFF2Rt8Wc+pFZLq3zqHmw+2ovxroxl24/SFf/X/jEa9WpR0LRrZbcFgebPz8lGVNfZwlY556bNlwiL25j8H2hoKEaLzDT2h/yX5muoKK/IO0esZ5OAsNzP5jAUKxZOYKUoWkr3S/S/n4+ip1TDpaf4/XAy/t/MgBlRZNSsxQ6DMtNhb/Tr9VJqluQP9W16gjwdn61/szjfD55jv6iD8dI5xfz4pFnzgJKXHB9ztcDaH+43EJD9YPbZ+O5lBnuQq1esQ55WkBA+wPOZufL8DWpSA+2VJmBoNflR10Ln9VmuhQ0rH6Xcj8ixSNinzvreaZwuHrVogS11f0AWe1jyt2YvVJIAUvkMDmkPFiC+Y7ZvTD6vMuF+sXaqwfAZp++2qgcMOoYk6alNC5fmWFnTWD+pIaNuEyC6ZbMtKMsBFWHukjD3FRcGGFiw6a3p8P29gK69fSWS7n2BUoigUIwqI9eP7EqSwPQUsTGesr2rm2PY2fcVq/PTX/x1YJvQe4ggTwQUZ1ONaPc6gKTTM4/zrYbFPg5+xe2b4eV6FpSOHOimWJw2Cnlr4SzWC4uE8d25ZXlMmOAnW2Pw+012fSuTc+5LuXunuZpDrv0uPZc7NZ9zJTq2N/2AMXdqxUqlgQDbzCuQKGJ7E3v1g0xBTf/g3uoyzdByakf81X/Vxp4ZuvafPxQY+YM3Tb6eIYRMMF0GuUxGdWMO7YaB1IUEgaAJJnWD6nCiM9Nz/m5FVBroPdo+aCuz8fmiDTU4ymMo6jllSYMl2X30MkWMj3u5pauexPOTsOiECfd15AfG75C50zXWnN4mhiqDmm9kzzh/7esoNg59BNpMIDEEoFzGAfsxo753n/gnTFed866BSCY+7wtHhtQajIRC7KTO+gjSJXfrMt9N+Y3xq7QTEXVYh+OHFALlZshpLKNm5F/+rdqOrgjhDpj1uBtgvKpKUObzWhO4Xien+okg3TVNc+rIA6fxMlnc0Zav1ltYM5AZaXxgQdHYfBBCvN5tLOrZ39N6iNNuABzIdc6JKfs2w8mmt5KJzksqjEWYx5OjnJlh0r4iukYcRuQcXzKz6ARc5QSZ3zOw2EpXiHy92PCOnNX08ovpWbJ6v7go/gLrOpr54OUIg/ctGszidPvU+LO8uPfZdGT0YLfrw0iP0mtcbhaxkg5iCLIHR/EejHKD0C7u/oPnMi4wcltBYTdSxik/fg7iHS3fN7XaqulljgebEJqDXqWBFg31KUHn/6LwWUs5TIBpGI59h8D0oKcBcvIMkCzqTIiKZmFY+49XhLDhowjf9gDmkx3WpS8dE3shIvcaQSNV3Tj7gByS4Tl/5AmJWTZhJKUfA1PnCA6khz4Qffu0FF4CxexdnVyCrWxNaV4qM1x9MfKB1O6v7zrt8zeSMxK6HeTxxHiTKyKbOcffJOul2raWQxP6P8tyeokGLHgP00M5VagNac2h+i8Mv3h2tQGBo1ZcM2xnIE+OPEcfMki935/Gr7hkhTWQHeDPd1J1GAF8wivI0syEIQGStM3AZgAL90uU2Jj6eImN+f5kZidtJ+/XOuVEN6Bbju8Pewrdp5eeByj7S3CU5CzqZeM6gHmhgB3TdG875xl26hgel4rGlfKJFuT8gwkb95721Rlwedm0ikvTYODcOvbnQpBHoeShUHno+yUXAt09eYoG4gToakmrjQzdWEER2HBawJS/zqrfhQsEEAgB2vht5PVXYrtXdi+r3asL+to3WuJEwN+gThHq+PJlHvrWQlRBZ4TbpjcJuv3Gx/6qQt+3eYS5HcFpV5dfCLmMnQaKf2QyM9U5Ts8C7XSjnJh5sUd1ZChaCWMhoAve76/sKkVJpb7xpVL8j9MdFolxyJIH1vwdYNO+4BxG4vP3/fxkleeikAhfa3ezzgcdyQ474nnwcDdBsNx/c2zCMC1Hl2TIS9lsxKqWMfcZRUv1+C7bj3+YospltJQbdomnfe3G5dhOiOKb+Rlq6gLBxvKVa38e8FQIN9pdu3r+AHJYZPs4Ma96CN7KHPL9jTyUl7dDLnP3Y+r+8865ZuZxlVJqoO7/xpViZsirV80MLEoNn00H3DEBpYjRGTlTNKVkaDuQ/YI3+Sxcrl4h02yvVTvth7TgrW2db+trdfJ7xmHq+yGlXNfoqqqwRmKZLrJWhYNJ9ug8r0EgZ4AeXVl9kZ7HN431pHC6KCBrIkh+Glkl7ImqNOXRjoFdC/GU8q+PJfUkOc5cThndlEDWtljrB6PwnDOAuP6Bu4fY8vAWCjZkR7o3c2U+HBE1GJ6V6NcMz01qGc02pNwa0xRJXBHmobPUqla29n6UsVC9JUC+GU+YpWnrVr0F3pTao9sRZTMrMVL/sgHZp+nFOP0CiYYNLBDTHLJ1HOv6Z/PyB2CnbuAUP/CsDa3fhxx3p0nMI1+b/orsN/KEI2pdMImszo0f9nF0S6KsOWG61li1Uj+JJC83bDIMK3otWiirnYgy6Rg5QYNYD/u+m/bLaFi5UpphHQEkKr53xCwpyycPQSso5QBJoJp+DtxJFWqndsGcXEDN6Io7TFUe3CdGNZgR4MTRZAGjzP/4ae0qH2nDwv5UYDWRKM76OESEPTGYp7nKSsoBtkDJd/obnqRE0MLyLRpYbFkIQd7tU40sxVGkUhLBlKcYaFxneFqpoa3CVTl5l2bHkk69DLBV1uitn0mt36Pu+EWheCT8C+OQ3tXoGZinw+Y4rI3CPGGzywZTRwvnXxS+dtfYTr/damn2hvk9vGT1XmigMrua0P5g6+4SQxdGHfU5ax/1WAIblJ/lqhEhrjlmGn9OY67J1UjOb6pWH1sgahxAEsr5RBBlT1HbHZ84stjgYe7tQAh0fueR0EJ4LW6f+ZHDbnnd72+j12USuCQUnUdavSjLmQu1YWlLgMGYYte4uSYIhM0HLn7Y1/oit14eCKXZZK+oosdHH1eLIryvt7dGW2tz0X4ti1xHeACTKyhWuMpfNP+u3DdIChpM5AG026hpofFlOBgaDS5O2Zb40xs8fWTPrc53ZHyUO6uSPU6KBxUKlDF1jk/+hV0anpyS1GQ0RW8NcvPTkZ2JeqaQKwWILIa8DV/zMdjQ1hDYTpEwi//ZjQ87TVlKuSdHX9EgyHwOCCbU3xpk0UrVSnQnDsYBbnaLBp0XkR1lgwaqcwbefvJWmYH/bv3eUgqe6/MGL/2lZtFYuSp/Fx+DPnDFOXfDCrUf0A2rjD70y58Z1iWcTUCxirl0FZ7pD6mD3sMfzFYp5a7UE6QcspxMu/y4dJbgtBv4SlxGkaWYQVa7jJO9U6ndvXlWUGh0Ibo41ZVcq6hTGwUNei3VFHljY92JcWl4ubBkjUNyYfChr7sT/WzWRlMNbC6KrDFMdGrLrVk+6pyNe8yeEZ4rlO57o9fIa9x5b156Mw7dVWvFX2ybCA0iUH3gvCxzIbFEbb4FA6E+61USj7K1bdwISD+OtnhdpbazUu/2qyBgbjPf8mCyiZfWvRMJT4NXNCvucgdHzLpA5+T4lUys0iTCAoXw7cjPpN0TqLl9QkZvPusqtADym3CjptgDBnfi9og9KjOfi1HpA02+7ZeM4C44xqvRB0pFZcGKpzAraCYi9nGvg1A6iuaooqwaAgtL9COn812OEtjljRmlAWzVLJCHRd+TOR2DPpZRZsZH5diDHoM5FzQSZNxNgN1xZjn34KFg20DiklQzsg5cTQQAOvAVSNMQIZLg6IXqzhy2GyXQ0COqJFnUao3qc5H8fXjEI5K1DTPlBI0T1MVBddQGZ/HNjjPxPl0kuZMpaazxxl3+RvvcP5pstWxRho+yaODpbaVvw7pjOlruXFOxacR2BN43Q1ujK46Ru59QlhxD28kkEsnE86wmuxGEnTenuQNzEhSSkP8bZYm0Qx66LR6jU+iICYUtSneAvjYrYak9n0OTmP5FpxouRbgez3A/SoI9rLpWUpOACXuDiVK8DO0dLQj5OBIbq4odUuOC6iTNs21IiVQv29KL8kv8NuGEgryY/OL5rvfjlKHWoiHZLgnI9cXyzzfB3+usiU1IxgbD2yo69wzZZjlMlq7hu2iAvRhayosLvN0LhTGLEQb9URX6z+QChwy/vx5x3bogNJMesdFNjd5ahtx5DNC/+rI2PR01JKdGtRE+8ni4dP1Pep9yLSPw35Fi4labDJ0U2eetFCsDr5bwO5mGaLZosszxogHFHveUsVJykcKFq/3x69kpNZg3mMQL1V9oYaYAacKQ8YKW4FVZ0bDXRBaAmq+pnnkpwYUQyETUn66KG4dAeWrndzXNr3tWpSlO6KPxnxgsvAFg4iIW37QAxeU5IQfYzfBx7k2ElBN7mGqNHwaptnoPJPB3caWBwHa/pnD3orjaJdz7eANoNSaHiOJYEYOR9qfLPKDX1vIyLaDbatxrgWAPl4BnO8WzfE1UF4V3P3PKzJ30TfDrl05LsdFkSZhhL025ZaLGJDW4G1EhJPZrJaR+OSdSBJQAmG22qILcyzpiSAnANvcqfzrWhjFz04PJSn0NYZ9GJKwo95jtnKyvoc1Vtcdlp2kIDaajz6hqDhPPEuMbL5dVWgyJTd01JbWb0fTH+eDLsCOgbbl0RQ6pSw5S/7sdjquH1YZ4fKg5HLoGQ4RzqOIBDDtTd7CU8Mc8S4kV6ZaSd3bnVOs58fLC2gKi0fRnG5LjlmJuna6B5rpPQvDBwp/tE8dgmicpdSqgvxCFA+VO1kZJyQVql7LwW4xJnlxfIHo/znN1UCZ3gAGIuiukK/5OzuXIinrKkMJzjlctEDjlvVl2wKOgHAkryU+pNyo14QlgPFIkDiu8s/VeRgnvmreKxe67vvBulPa4wSG3CP17N5tvPx+sTp2fDc7ozAY/YLMRxWmVE07+ZfWSX7OwECqsnNOKE/JGPBhUrhGHh6HgUcgUjhD5jNOTX/BXFWI/K2JhAypIE3y4vqniASEmzldIIW0eG5iPoah1s+/maU8Pd6f+GyKp1j/NaJaVYsDUoc6NdTBJl/XR2g8bh6DHAEHlHmmnl70vFfix22I9FKGq9+wN4SjE0RlpN/nKTN4GTShJLZafo0NWXgHEseTUhrGI8NezgS2QD5n35gPGMVj93r3DhT6+diryIFsspEMnHB9F+B85wwXjUACGE7ZRslfZ9qIJKEDFIXLoUdP1OrP3Csnd1qtIZpOhnjrklS5ao9P9MuIsKbhrccW0hE9g3JZQxevht0hNoxzkGcXnFxVQeeA2PplzkGC8Ae0xRy/Glkt92D7qIxIWG0oIu3+ekagzCn17Wh9gFgJJdOM+RXlKpnHX0RnCn4f/Zck3+UzB1eci1/XPV+Pw7s1cRJey8Yp1FUWvsLnlDWmIsoS3Gbs/RqsmrLcir6laZNJCM52LkAGBydAYrkSSkQ/rXyijWW18r0D+vhpXMm6ZcOwDSIT9p7Gq4pjCDojfZE853oQY5AHqogHjsOa7R7/S2hr6Blxyxwm4jWWRcFvB/HtqpRnCCh5vkqkaUoZHGrI71hJzzb/W4s8tQHfEEoZkbfrGofw5xOapsSPxGOsuc/CeIfiKcPvn93jts1ExMD9zDDt5XMYkhmFTsK4FO5WyW9G+lZ7iGD7ZWFOVm7VTd3MObaJrRAjgrviNBxQwcQ9uEXAsRkuoOzWInsJVMW5sTA2VN+AxIPZ7c6IwpOg4TKbsT3X6YOXj3r4f16l29RYMNBPgUyoOZsAGpPGeXa1DpDPp2KAYeBlPj8nLV5Q0k+YJY7lZksha10J8hn7X1G3IIvy/f30n6Us4JTpC91lZm2bPdQbD/+t0t5riDMHdbI+uokFU30SkvrFJn840vt9SyPzo0Lc0CkbdeHsu8565OHpm3xvMcWTDJuKrStF3z3P/UNLhwhdCT1wRYRr4IQk2HvLkcZ+HekB/BVR6ALKdsTf3M7Adk25wXqUgAkpfItMfgrWp6Fup2WswpalSVQH2n7GoJz0z7XrDmO7pqGjj9nHDZbRDFveKOvBbxN7yu4pzR1s2CcxxV8L4Ugpd+AssUuNIFVqwL+p7NapWisx5H13uMQ1gXPNfhHEOXjRf9azmveMiGy46iL9M7HTj1H1Vfo+i7s3CfGDgWtwiuVvZ891qdpN19XrvqLQNj5PTWydZvPVD6Gwlqqr3jrIfKWbhk96FrKa0P8QBDJtYpOm8QFFlQQpplCabD/PXqVrEJtePWNSBuYXZJa5Mdofl+g5bXm0k+rJOd9gWTzg1qIshZsCAGfQ4kkbfKzDAu1ZZLL2G3YSqh7achFta6vAfXljE+cpynx1GnzLpCqdt5EkQFSOvwpkXA+c8mSdrwyl/2MgidlS2JoqHf7QhY2elLkRzBz8FuzI7Fu7hj2w3T0MJkvtkYM+GAA5Q7XmDOSQWv0Q9JP8T2gYbZn613bPE2w1mR1DMBSa/7kOIkX1dXnIGcRDG9WIVYnTGLkDq95YVpJY8vDH96ICk+1pC087CIFZEuCEFoVz7r0DXhTw1A5Ij0PtWZMwm0SWq+WW4boHgji/ZzCVvgIB93QLXVPlvsYwSEEXW5p3PhKNoFqvX2181WFUYoXLwq7Z5FbmBDuCvP0TSunpOR4B8D+PgJIfN//HsPM4HvfxqYIw1d4e86jv3Q1qpzJq7d5iLZgwSgrMDN2FFaEj7YJAmmiHIiQTvsEe/5UH+U8T+RDsCPZZKtdDcvpDrDOyp53aWdvHySzyibAWJRlV91D0aFxVJaDnQe/A4B1EGLrpIxPjgorOwBWwSkAOiNSx5PrdRr8ehxcum3PPAIlhsQgZrV6JFVDWb2w9L6jsgiL6EbdPadb5XF5a9dN+cVKI2APfXzeFfFPNChj6uZ3nW9rSQPQyECBdWkMCvfWu7Ve+gsOHEhbVWA6VtkMAAAA">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#050b14;color:#eef6ff;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+body{display:flex;min-height:100vh;font-size:15.5px;font-weight:500;line-height:1.55;letter-spacing:.015em}
+@media(max-width:640px){body{font-size:15px}}
+.rail{position:sticky;top:0;height:100vh;width:64px;flex:0 0 64px;background:#081426;border-right:1px solid #1d3a5f;display:flex;flex-direction:column;align-items:center;padding:10px 6px;gap:8px;overflow-y:auto;perspective:520px}
+.rail button{width:48px;min-height:48px;border-radius:12px;cursor:pointer;position:relative;color:#eaf6ff;font-size:11.5px;font-weight:700;text-shadow:0 1px 3px rgba(0,0,10,.9);background:radial-gradient(1.5px 1.5px at 18% 22%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 30%,#bae6fd 50%,transparent 51%),radial-gradient(1.2px 1.2px at 62% 78%,#f0abfc 50%,transparent 51%),linear-gradient(145deg,rgba(168,85,247,.42),rgba(34,211,238,.28) 45%,rgba(3,12,24,.96));border:1px solid rgba(103,232,249,.65);box-shadow:inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 0 rgba(2,8,16,.85),0 4px 0 rgba(2,10,18,.95),0 9px 16px rgba(0,0,0,.5);transform-style:preserve-3d;transition:transform .22s cubic-bezier(.2,1.65,.35,1),box-shadow .22s;animation:railPopIn .48s cubic-bezier(.2,1.65,.35,1) backwards}
+@keyframes railPopIn{from{opacity:0;transform:translateY(12px) rotateX(-50deg) scale(.8)}60%{opacity:1;transform:translateY(-4px) rotateX(8deg) scale(1.07)}to{opacity:1;transform:none}}
+.rail button:hover,.rail button:focus-visible{transform:translateY(-3px) rotateX(7deg) rotateY(-7deg) scale(1.06);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 6px 0 rgba(2,10,18,.95),0 14px 22px rgba(0,0,0,.55),0 0 22px rgba(168,85,247,.65)}
+.rail button.active{color:#fff;border-color:#fbbf24;transform:translateY(-2px) scale(1.04);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 5px 0 rgba(2,10,18,.95),0 12px 20px rgba(0,0,0,.55),0 0 18px rgba(251,191,36,.55)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #67e8f9;outline-offset:2px}
+main{flex:1;min-width:0;max-width:880px;margin:0 auto;padding:18px 16px 48px}
+header{position:relative;overflow:hidden;isolation:isolate;padding:22px 6px 10px;min-height:210px}
+header>*{position:relative;z-index:2}
+.xgo-watermark{position:absolute;left:50%;top:50%;width:clamp(250px,68vw,390px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;opacity:.30;transform:translate(-50%,-50%) perspective(700px) rotateX(12deg) rotateY(-14deg);filter:drop-shadow(0 24px 34px rgba(0,0,0,.65)) drop-shadow(0 0 26px rgba(34,211,238,.55));-webkit-mask-image:radial-gradient(circle,#000 55%,transparent 72%);mask-image:radial-gradient(circle,#000 55%,transparent 72%);pointer-events:none;z-index:0;animation:xgoFloat 8s ease-in-out infinite}
+@media(max-width:640px){.xgo-watermark{width:min(330px,86vw);opacity:.27}}
+@keyframes xgoFloat{0%,100%{transform:translate(-50%,-52%) perspective(700px) rotateX(12deg) rotateY(-14deg)}50%{transform:translate(-50%,-47%) perspective(700px) rotateX(8deg) rotateY(-6deg) scale(1.03)}}
+h1{font-size:29px;line-height:1.15;margin:8px 0;text-shadow:0 3px 14px rgba(0,0,0,.9),0 0 22px rgba(34,211,238,.35)}h2{font-size:21px;margin:0 0 10px}h3{margin:14px 0 6px}
+.sub{color:#bcd7f5}.badge{display:inline-block;background:#0d2138;border:1px solid #28507e;border-radius:999px;padding:4px 10px;margin:3px 4px 3px 0;font-size:13px}
+section{display:none;background:#081426;border:1px solid #1d3a5f;border-radius:16px;padding:16px;margin-top:16px}
+section.active{display:block}
+label{display:block;margin:12px 0 5px;color:#d6eaff;font-weight:650}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #28507e;background:#040a13;color:#eef6ff;font-size:16px;font-family:inherit}
+textarea{line-height:1.5}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.btn{background:#22d3ee;color:#03131c;border:0;border-radius:12px;padding:12px 16px;font-weight:800;cursor:pointer;margin:10px 8px 0 0}
+.btn.secondary{background:#0d2138;color:#eef6ff;border:1px solid #28507e}.btn.danger{background:#5c1e24;color:#ffe8ea}.btn.small{padding:8px 11px;margin:6px 6px 0 0}
+.card{background:#0b1c30;border:1px solid #21476f;border-radius:14px;padding:14px;margin:12px 0;overflow-wrap:anywhere}
+.row{display:flex;gap:10px;flex-wrap:wrap}.row>*{flex:1;min-width:140px}
+.stat{font-size:26px;font-weight:800}.muted{color:#a9c3de}.warn{background:#2a2110;border-color:#6b5518}
+.bar{height:12px;background:#040a13;border:1px solid #28507e;border-radius:999px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#22d3ee,#a855f7)}
+.check{display:flex;gap:9px;align-items:flex-start;margin:7px 0}.check input{width:auto;margin-top:4px}
+.xgo-diagram{background:rgba(3,12,24,.72);border:1px solid rgba(103,232,249,.4);border-radius:16px;padding:14px;margin:14px 0}
+.xgo-diagram svg{width:100%;height:auto;display:block}.xgo-diagram figcaption{font-size:13px;opacity:.92;margin-top:8px}
+footer{color:#93b2d1;font-size:14px;margin-top:22px}
+@media(max-width:520px){.rail{width:56px;flex-basis:56px}.rail button{width:44px}main{padding:14px 12px 40px}h1{font-size:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.xgo-watermark,.rail button{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<nav class="rail" aria-label="Sections">
+<button type="button" data-go="home" aria-label="Home" title="Home">🏠</button>
+<button type="button" data-go="docs" aria-label="Documents" title="Documents">📄</button>
+<button type="button" data-go="plan" aria-label="Merge and split plan" title="Plan">🧩</button>
+<button type="button" data-go="rename" aria-label="Rename planner" title="Rename">✏️</button>
+<button type="button" data-go="learn" aria-label="Learn PDF structure" title="Learn">🎓</button>
+<button type="button" data-go="data" aria-label="Export and backup" title="Data">💾</button>
+<button type="button" data-go="guide" aria-label="Guide" title="Guide">🧭</button>
+</nav>
+<main>
+<header>
+<img class="xgo-watermark" src="data:image/webp;base64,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" alt="" aria-hidden="true" title="AI-generated illustration">
+<div><span class="badge">📄 Xgo</span><span class="badge">v1000.0</span><span class="badge">A$20/month</span><span class="badge">100% local / offline</span><span class="badge">Metadata only</span></div>
+<h1>Xgo PDF Helper Offline</h1>
+<p class="sub">Organise your PDFs offline: list files, keep reading notes and checklists, plan clean names, and build a merge / split <strong>plan</strong> you can export.</p>
+<p class="muted">By Joel Garland / Xgo. AI-generated illustration behind the title. No cloud, no account, no tracking in this page.</p>
+<div class="card warn"><strong>Honest limit up front:</strong> this helper does <strong>not</strong> edit, render, merge or split actual PDFs yet — no PDF library is bundled. It never uploads files and does not read file contents; it only uses the name, size, type and modified date your browser reports. It does not guess page counts.</div>
+<section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
+
+<section id="home" aria-label="Home"><h2>🏠 Home</h2>
+<p>Start by picking PDF files (metadata only), or add entries by hand. Then add notes, tick the reading checklist, order your plan, and export it.</p>
+<div class="row">
+<div class="card"><div class="stat" id="statDocs">0</div><div class="muted">documents listed</div></div>
+<div class="card"><div class="stat" id="statSize">0 B</div><div class="muted">total known size</div></div>
+<div class="card"><div class="stat" id="statProgress">0%</div><div class="muted">reading checklist done</div></div>
+<div class="card"><div class="stat" id="statNotes">0</div><div class="muted">documents with notes</div></div>
+</div>
+<div class="bar" aria-label="Checklist progress bar"><i id="progressBar" style="width:0%"></i></div>
+<button class="btn" type="button" data-jump="docs">Add documents</button>
+<button class="btn secondary" type="button" data-jump="plan">Build plan</button>
+<button class="btn secondary" type="button" id="sampleBtnHome">Load sample docs</button>
+<button class="btn secondary" type="button" data-jump="guide">Guide</button>
+<p id="homeMsg" role="status" aria-live="polite"></p>
+</section>
+
+<section id="docs" aria-label="Documents"><h2>📄 Documents</h2>
+<p class="muted">Picking files here does not upload them and does not read inside them. Only name, size, type and last-modified date are stored, in localStorage on this device.</p>
+<label for="filePick">Pick PDF files (metadata only)</label>
+<input id="filePick" type="file" accept=".pdf,application/pdf" multiple aria-describedby="fileHelp">
+<p id="fileHelp" class="muted">You can pick more than once. Non-PDF names are still listed if you pick them, so you can spot mistakes — check the type shown.</p>
+<h3>Add an entry by hand</h3>
+<div class="row"><div><label for="manualName">File name</label><input id="manualName" placeholder="e.g. Tax Return 2026 (final).pdf" maxlength="160"></div>
+<div><label for="manualSize">Size in KB (optional)</label><input id="manualSize" type="number" min="0" step="any" placeholder="e.g. 248"></div></div>
+<button class="btn" type="button" id="manualAdd">Add entry</button>
+<button class="btn secondary" type="button" id="sampleBtn">Load sample docs</button>
+<label for="searchBox">Search documents and notes</label>
+<input id="searchBox" type="search" placeholder="Search name, note, group…">
+<p id="docsMsg" role="status" aria-live="polite"></p>
+<div id="docList"></div>
+</section>
+
+<section id="plan" aria-label="Merge and split plan"><h2>🧩 Merge / split plan builder</h2>
+<p>This makes an ordered <strong>plan</strong> — it does not create a merged PDF. Use ↑ ↓ to order documents, set a group (for example <span class="mono">A</span> = first merged file, <span class="mono">B</span> = second), and type the page range you intend to use. Page ranges are your own notes; this app cannot see pages inside a file.</p>
+<div id="planList"></div>
+<button class="btn" type="button" id="exportPlanTxt">Export plan (.txt)</button>
+<button class="btn secondary" type="button" id="exportPlanJson">Export plan (.json)</button>
+<p id="planMsg" role="status" aria-live="polite"></p>
+</section>
+
+<section id="rename" aria-label="Rename planner"><h2>✏️ Rename planner</h2>
+<p>Suggested clean names: lower-case, words joined with hyphens, tidy <span class="mono">.pdf</span> ending. This only suggests names — it does not rename files on your device. Rename them yourself in your file manager, then tick “Filed / rename planned”.</p>
+<div id="renameList"></div>
+<button class="btn" type="button" id="exportRename">Export rename list (.txt)</button>
+<button class="btn secondary" type="button" id="copyRename">Copy rename list</button>
+<p id="renameMsg" role="status" aria-live="polite"></p>
+</section>
+
+<section id="learn" aria-label="Learn PDF structure"><h2>🎓 Learn: what is inside a PDF?</h2>
+<p>A PDF is like a tidy parcel. The parcel label and contents list help a reader app find each part quickly, even in a big file.</p>
+<figure class="xgo-diagram" aria-label="PDF structure diagram"><h3>Inside a PDF — picture</h3>
+<svg viewBox="0 0 640 230" role="img" aria-label="Diagram: a PDF contains pages, fonts, images, metadata and a cross-reference table"><title>Inside a PDF</title>
+<rect x="10" y="20" width="620" height="190" rx="18" fill="#071426" stroke="#67e8f9" stroke-width="2"/>
+<text x="320" y="48" text-anchor="middle" fill="#bae6fd" font-size="17" font-weight="bold">One PDF file</text>
+<g font-size="14" font-weight="bold" fill="#f8fbff" text-anchor="middle">
+<rect x="30" y="70" width="130" height="80" rx="14" fill="#0b2239" stroke="#fbbf24"/><text x="95" y="105">📄 Pages</text><text x="95" y="128" font-size="12" font-weight="normal">words + layout</text>
+<rect x="180" y="70" width="130" height="80" rx="14" fill="#0b2239" stroke="#67e8f9"/><text x="245" y="105">🔤 Fonts</text><text x="245" y="128" font-size="12" font-weight="normal">letter shapes</text>
+<rect x="330" y="70" width="130" height="80" rx="14" fill="#0b2239" stroke="#f0abfc"/><text x="395" y="105">🖼️ Images</text><text x="395" y="128" font-size="12" font-weight="normal">photos + scans</text>
+<rect x="480" y="70" width="130" height="80" rx="14" fill="#0b2239" stroke="#86efac"/><text x="545" y="105">🏷️ Metadata</text><text x="545" y="128" font-size="12" font-weight="normal">title + dates</text>
+</g>
+<text x="320" y="185" text-anchor="middle" fill="#fbbf24" font-size="14">+ a cross-reference table: the contents list that says where each part lives</text>
+</svg><figcaption>Simple picture, not to scale. Real PDFs can also hold links, forms, annotations and security settings. This app does not open or inspect these parts.</figcaption></figure>
+<div class="card"><h3>Pages</h3><p>Each page has instructions: draw this text here, put that image there. Text may be real selectable words, or just a scanned picture of words — that is why some PDFs cannot be searched.</p></div>
+<div class="card"><h3>Fonts</h3><p>Letter shapes can be embedded in the file so it looks the same on other devices. Embedding only part of a font keeps the file smaller.</p></div>
+<div class="card"><h3>Images</h3><p>Photos and scans are often the biggest part. A huge file is often a few large images, not lots of text.</p></div>
+<div class="card"><h3>Why merging is real work</h3><p>A true merge must copy pages, fonts and images, then rebuild the contents list so nothing points to the wrong place. That needs a proper PDF library — which this honest organiser does not bundle yet. Your exported plan records the order and groups so the job is clear when you use a full editor.</p></div>
+<button class="btn secondary" type="button" data-jump="guide">Back to guide</button>
+</section>
+
+<section id="data" aria-label="Export and backup"><h2>💾 Export / backup</h2>
+<p>Export your notes and plan, or import a backup you exported before. Exports are plain files you control.</p>
+<button class="btn" type="button" id="exportJson">Export all (.json)</button>
+<button class="btn secondary" type="button" id="exportNotes">Export notes (.txt)</button>
+<button class="btn secondary" type="button" id="exportTxt2">Export plan (.txt)</button>
+<label for="importText">Import JSON backup</label>
+<textarea id="importText" rows="6" placeholder="Paste exported JSON here"></textarea>
+<button class="btn secondary" type="button" id="importBtn">Import</button>
+<button class="btn danger" type="button" id="clearBtn">Delete all</button>
+<p id="dataMsg" role="status" aria-live="polite"></p>
+</section>
+
+<section id="guide" aria-label="Guide"><h2>🧭 Guide — step by step</h2>
+<figure class="xgo-diagram" aria-label="How PDF Helper works diagram"><h3>📄 How it works — picture guide</h3>
+<svg viewBox="0 0 640 170" role="img" aria-label="Step flow: Pick files then Add notes then Order plan then Export plan"><title>PDF Helper step flow</title>
+<text x="320" y="30" text-anchor="middle" fill="#bae6fd" font-size="17" font-weight="bold">PDF Helper: 4 easy steps</text>
+<g><rect x="10" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="80" cy="82" r="17" fill="#7c3aed"/><text x="80" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">1</text><text x="80" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Pick files</text></g>
+<text x="160" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="170" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="240" cy="82" r="17" fill="#7c3aed"/><text x="240" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">2</text><text x="240" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Add notes</text></g>
+<text x="320" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="330" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="400" cy="82" r="17" fill="#7c3aed"/><text x="400" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">3</text><text x="400" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Order plan</text></g>
+<text x="480" y="105" text-anchor="middle" fill="#fbbf24" font-size="26" font-weight="bold">›</text>
+<g><rect x="490" y="55" width="140" height="86" rx="16" fill="#0b2239" stroke="#67e8f9" stroke-width="2"/><circle cx="560" cy="82" r="17" fill="#7c3aed"/><text x="560" y="89" text-anchor="middle" fill="#fff" font-size="17" font-weight="bold">4</text><text x="560" y="122" text-anchor="middle" fill="#f8fbff" font-size="14" font-weight="bold">Export plan</text></g>
+</svg><figcaption>Follow steps 1 to 4 in order. Honest caption: this organises and plans only — it does not edit, render, merge or split the actual PDF files.</figcaption></figure>
+<ol>
+<li><strong>Pick files</strong> in Documents, or add entries by hand. Only name, size, type and modified date are kept.</li>
+<li><strong>Add notes</strong> per document and tick the reading checklist: opened, skimmed, key pages noted, filed / rename planned.</li>
+<li><strong>Order plan</strong> with ↑ ↓, set merge groups and your own page-range notes.</li>
+<li><strong>Export plan</strong> and notes as .txt or .json, and check the rename suggestions.</li>
+</ol>
+<div class="card warn"><h3>Honest limits</h3>
+<p>100% local and offline. No real PDF editing or rendering library is bundled, so this app does not edit, merge, split, render, search inside, or count pages in actual PDFs yet. Files are never uploaded and their contents are never read — metadata only. Page ranges and groups are your own plan notes. Data lives in localStorage on this device/browser; clearing browser data can delete it, so export a backup. Preview before going live: moelzy checks this local preview first; nothing is published until he approves.</p></div>
+</section>
+
+<footer>Ask first before coding: open an issue, pull request only, at least one approval from moelzy, moelzy merges himself. All Rights Reserved. Subscription A$20/month · By Joel Garland / Xgo · v1000.0</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function go(id){document.querySelectorAll('section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('[data-go]').forEach(b=>{b.classList.toggle('active',b.dataset.go===id);b.setAttribute('aria-current',b.dataset.go===id?'page':'false')});window.scrollTo(0,0)}
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.go)));
+document.querySelectorAll('[data-jump]').forEach(b=>b.addEventListener('click',()=>go(b.dataset.jump)));
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function download(name,text,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:type||'text/plain'}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)}
+
+/*LOGIC-START*/
+const CHECK_LABELS=['Opened','Skimmed','Key pages noted','Filed / rename planned'];
+function cleanFilename(name){
+  let base=String(name??'').trim().replace(/\.[a-z0-9]{1,8}$/i,'');
+  base=base.replace(/&/g,' and ').replace(/['’]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').replace(/-{2,}/g,'-');
+  if(!base)base='document';
+  return base.slice(0,90).replace(/-+$/,'')+'.pdf';
+}
+function uniqueCleanNames(names){
+  const seen={},out=[];
+  (Array.isArray(names)?names:[]).forEach(n=>{
+    let clean=cleanFilename(n),stem=clean.slice(0,-4),candidate=clean,k=2;
+    while(seen[candidate]){candidate=stem+'-'+k+'.pdf';k++}
+    seen[candidate]=true;out.push(candidate);
+  });
+  return out;
+}
+function formatSize(bytes){
+  if(bytes===null||bytes===undefined||bytes===''||!isFinite(Number(bytes))||Number(bytes)<0)return 'Size unknown';
+  let n=Number(bytes);const units=['B','KB','MB','GB'];
+  let u=0;while(n>=1024&&u<units.length-1){n/=1024;u++}
+  const shown=u===0?String(Math.round(n)):(Math.round(n*10)/10).toString().replace(/\.0$/,'');
+  return shown+' '+units[u];
+}
+function moveItem(arr,index,dir){
+  const out=Array.isArray(arr)?arr.slice():[];
+  const j=index+dir;
+  if(index<0||index>=out.length||j<0||j>=out.length)return out;
+  const tmp=out[index];out[index]=out[j];out[j]=tmp;return out;
+}
+function checklistPercent(done,total){
+  if(!total||total<=0)return 0;
+  return Math.round(Math.min(total,Math.max(0,done))/total*100);
+}
+function docsProgress(docs){
+  const list=Array.isArray(docs)?docs:[];
+  let done=0;list.forEach(d=>{(Array.isArray(d.checks)?d.checks:[]).slice(0,4).forEach(c=>{if(c)done++})});
+  return checklistPercent(done,list.length*4);
+}
+function totalKnownSize(docs){
+  return (Array.isArray(docs)?docs:[]).reduce((sum,d)=>sum+(isFinite(Number(d.size))&&Number(d.size)>0?Number(d.size):0),0);
+}
+function searchDocs(docs,query){
+  const q=String(query??'').trim().toLowerCase();
+  const list=Array.isArray(docs)?docs:[];
+  if(!q)return list.slice();
+  return list.filter(d=>[d.name,d.notes,d.group,d.range,cleanFilename(d.name)].join(' ').toLowerCase().includes(q));
+}
+function cleanDocs(raw){
+  if(!Array.isArray(raw))return [];
+  return raw.filter(d=>d&&typeof d.name==='string'&&d.name.trim()).map((d,i)=>({
+    id:String(d.id||('doc-'+i+'-'+d.name.trim())),
+    name:d.name.trim().slice(0,160),
+    size:(d.size===null||d.size===undefined||!isFinite(Number(d.size))||Number(d.size)<0)?null:Math.round(Number(d.size)),
+    type:String(d.type||'application/pdf').slice(0,80),
+    lastModified:(d.lastModified&&isFinite(Number(d.lastModified)))?Number(d.lastModified):null,
+    notes:String(d.notes||'').slice(0,2000),
+    checks:[0,1,2,3].map(k=>!!(Array.isArray(d.checks)&&d.checks[k])),
+    group:String(d.group||'A').trim().slice(0,12)||'A',
+    range:String(d.range||'').trim().slice(0,40)
+  }));
+}
+function planText(docs){
+  const list=cleanDocs(docs),names=uniqueCleanNames(list.map(d=>d.name));
+  const lines=['Xgo PDF Helper Offline — merge / split PLAN (not a merged PDF)','Order, group and page ranges are your plan notes. This app did not edit any PDF.',''];
+  list.forEach((d,i)=>{lines.push((i+1)+'. [Group '+d.group+'] '+d.name+'  ->  '+names[i]+(d.range?'  | pages: '+d.range:'  | pages: all / not noted')+'  | '+formatSize(d.size))});
+  if(!list.length)lines.push('(no documents yet)');
+  return lines.join('\n');
+}
+function notesText(docs){
+  const list=cleanDocs(docs);
+  const lines=['Xgo PDF Helper Offline — reading notes',''];
+  list.forEach((d,i)=>{
+    const done=d.checks.filter(Boolean).length;
+    lines.push((i+1)+'. '+d.name+' ('+formatSize(d.size)+') — checklist '+done+'/4 ('+checklistPercent(done,4)+'%)');
+    lines.push('   Notes: '+(d.notes||'(none)'));
+  });
+  if(!list.length)lines.push('(no documents yet)');
+  return lines.join('\n');
+}
+function renameText(docs){
+  const list=cleanDocs(docs),names=uniqueCleanNames(list.map(d=>d.name));
+  const lines=['Xgo PDF Helper Offline — rename suggestions (rename files yourself; nothing was renamed)',''];
+  list.forEach((d,i)=>lines.push(d.name+'  ->  '+names[i]));
+  if(!list.length)lines.push('(no documents yet)');
+  return lines.join('\n');
+}
+function sampleDocs(){
+  return cleanDocs([
+    {id:'sample-1',name:'Tax Return 2026 (FINAL v2).pdf',size:248000,type:'application/pdf',lastModified:null,notes:'Sample: check deductions page before filing.',checks:[true,true,false,false],group:'A',range:'1-4'},
+    {id:'sample-2',name:'WorkCover & Recovery Plan.pdf',size:512000,type:'application/pdf',lastModified:null,notes:'Sample: key dates noted in diary.',checks:[true,false,false,false],group:'A',range:'all'},
+    {id:'sample-3',name:'scan_001.PDF',size:3400000,type:'application/pdf',lastModified:null,notes:'Sample: big scan — probably images. Rename to something meaningful.',checks:[false,false,false,false],group:'B',range:'2-3'}
+  ]);
+}
+/*LOGIC-END*/
+
+let docs=[];
+try{docs=cleanDocs(JSON.parse(localStorage.getItem('xgoPdfHelperOfflineV1')||'[]'))}catch(e){docs=[]}
+function save(){try{localStorage.setItem('xgoPdfHelperOfflineV1',JSON.stringify(docs))}catch(e){}render()}
+function saveQuiet(){try{localStorage.setItem('xgoPdfHelperOfflineV1',JSON.stringify(docs))}catch(e){}renderStats()}
+function fmtDate(ms){if(!ms)return 'Modified date unknown';try{return new Date(ms).toLocaleString('en-AU')}catch(e){return 'Modified date unknown'}}
+function renderStats(){
+  $('statDocs').textContent=docs.length;
+  $('statSize').textContent=formatSize(totalKnownSize(docs));
+  const pct=docsProgress(docs);$('statProgress').textContent=pct+'%';$('progressBar').style.width=pct+'%';
+  $('statNotes').textContent=docs.filter(d=>d.notes.trim()).length;
+}
+function render(){
+  renderStats();
+  const q=$('searchBox').value;
+  const shown=searchDocs(docs,q);
+  const clean=uniqueCleanNames(docs.map(d=>d.name));
+  $('docList').innerHTML=shown.length?shown.map(d=>{
+    const idx=docs.indexOf(d),done=d.checks.filter(Boolean).length;
+    return `<div class="card"><strong>${esc(d.name)}</strong>
+    <div class="muted">${esc(formatSize(d.size))} · ${esc(d.type||'type unknown')} · ${esc(fmtDate(d.lastModified))}</div>
+    <div>Suggested name: <span class="mono">${esc(clean[idx])}</span></div>
+    <div class="muted">Checklist ${done}/4 (${checklistPercent(done,4)}%) · Group ${esc(d.group)}${d.range?' · pages '+esc(d.range):''}</div>
+    ${CHECK_LABELS.map((label,k)=>`<label class="check"><input type="checkbox" data-check-id="${esc(d.id)}" data-check-k="${k}" ${d.checks[k]?'checked':''}> ${esc(label)}</label>`).join('')}
+    <label for="notes-${esc(d.id)}">Annotation notes</label>
+    <textarea id="notes-${esc(d.id)}" rows="3" data-notes="${esc(d.id)}" placeholder="Your notes about this document…">${esc(d.notes)}</textarea>
+    <button class="btn danger small" type="button" data-del="${esc(d.id)}">Delete entry</button></div>`;
+  }).join(''):'<p class="muted">No documents match. Pick files, add an entry by hand, or load the samples.</p>';
+
+  $('planList').innerHTML=docs.length?docs.map((d,i)=>`<div class="card">
+    <strong>${i+1}. ${esc(d.name)}</strong><div class="muted">${esc(formatSize(d.size))} · suggested <span class="mono">${esc(clean[i])}</span></div>
+    <div class="row"><div><label for="group-${esc(d.id)}">Merge group</label><input id="group-${esc(d.id)}" data-group="${esc(d.id)}" value="${esc(d.group)}" maxlength="12"></div>
+    <div><label for="range-${esc(d.id)}">Page range (your note)</label><input id="range-${esc(d.id)}" data-range="${esc(d.id)}" value="${esc(d.range)}" placeholder="e.g. 1-3, 5" maxlength="40"></div></div>
+    <button class="btn secondary small" type="button" data-up="${i}" aria-label="Move ${esc(d.name)} up">↑ Up</button>
+    <button class="btn secondary small" type="button" data-down="${i}" aria-label="Move ${esc(d.name)} down">↓ Down</button>
+    </div>`).join(''):'<p class="muted">No documents yet — add some in Documents first.</p>';
+
+  $('renameList').innerHTML=docs.length?docs.map((d,i)=>`<div class="card"><div class="mono">${esc(d.name)}</div><div aria-hidden="true">↓</div><div class="mono"><strong>${esc(clean[i])}</strong></div></div>`).join(''):'<p class="muted">No documents yet.</p>';
+
+  document.querySelectorAll('[data-check-id]').forEach(c=>c.addEventListener('change',()=>{
+    const d=docs.find(x=>x.id===c.dataset.checkId);if(d){d.checks[Number(c.dataset.checkK)]=c.checked;save()}
+  }));
+  document.querySelectorAll('[data-notes]').forEach(t=>t.addEventListener('input',()=>{
+    const d=docs.find(x=>x.id===t.dataset.notes);if(d){d.notes=t.value.slice(0,2000);saveQuiet()}
+  }));
+  document.querySelectorAll('[data-del]').forEach(b=>b.addEventListener('click',()=>{
+    const d=docs.find(x=>x.id===b.dataset.del);
+    if(d&&confirm('Delete the entry for “'+d.name+'”? This only removes it from this list — your actual file is untouched.')){
+      docs=docs.filter(x=>x.id!==d.id);save();$('docsMsg').textContent='Entry deleted. Your actual file was not touched.';
+    }
+  }));
+  document.querySelectorAll('[data-up]').forEach(b=>b.addEventListener('click',()=>{docs=moveItem(docs,Number(b.dataset.up),-1);save()}));
+  document.querySelectorAll('[data-down]').forEach(b=>b.addEventListener('click',()=>{docs=moveItem(docs,Number(b.dataset.down),1);save()}));
+  document.querySelectorAll('[data-group]').forEach(inp=>inp.addEventListener('input',()=>{
+    const d=docs.find(x=>x.id===inp.dataset.group);if(d){d.group=inp.value.trim().slice(0,12)||'A';saveQuiet()}
+  }));
+  document.querySelectorAll('[data-range]').forEach(inp=>inp.addEventListener('input',()=>{
+    const d=docs.find(x=>x.id===inp.dataset.range);if(d){d.range=inp.value.trim().slice(0,40);saveQuiet()}
+  }));
+}
+$('filePick').addEventListener('change',e=>{
+  const files=[...e.target.files];
+  // Metadata only: name, size, type, lastModified. File contents are never read.
+  files.forEach((f,i)=>docs.push({id:'doc-'+Date.now()+'-'+i+'-'+Math.random().toString(36).slice(2,7),name:f.name,size:f.size,type:f.type||'application/pdf',lastModified:f.lastModified||null,notes:'',checks:[false,false,false,false],group:'A',range:''}));
+  docs=cleanDocs(docs);save();
+  $('docsMsg').textContent=files.length?('Added '+files.length+' entr'+(files.length===1?'y':'ies')+' from file metadata only. Contents were not read or uploaded.'):'No files picked.';
+  e.target.value='';
+});
+$('manualAdd').addEventListener('click',()=>{
+  const name=$('manualName').value.trim();if(!name){$('docsMsg').textContent='Type a file name first.';return}
+  const kb=parseFloat($('manualSize').value);
+  docs.push({id:'doc-'+Date.now(),name:name,size:isFinite(kb)&&kb>=0?Math.round(kb*1024):null,type:'application/pdf',lastModified:null,notes:'',checks:[false,false,false,false],group:'A',range:''});
+  docs=cleanDocs(docs);$('manualName').value='';$('manualSize').value='';save();$('docsMsg').textContent='Entry added by hand.';
+});
+function loadSamples(msgEl){
+  const existing=new Set(docs.map(d=>d.id));
+  const fresh=sampleDocs().filter(d=>!existing.has(d.id));
+  docs=cleanDocs(docs.concat(fresh));save();
+  const msg=fresh.length?'Sample docs loaded (clearly labelled Sample in their notes).':'Samples are already in your list.';
+  if(msgEl)msgEl.textContent=msg;
+}
+$('sampleBtn').addEventListener('click',()=>loadSamples($('docsMsg')));
+$('sampleBtnHome').addEventListener('click',()=>{loadSamples($('homeMsg'));go('docs')});
+$('searchBox').addEventListener('input',render);
+$('exportPlanTxt').addEventListener('click',()=>{download('xgo-pdf-plan.txt',planText(docs));$('planMsg').textContent='Plan exported as text. It is a plan only — no PDF was merged.'});
+$('exportPlanJson').addEventListener('click',()=>{download('xgo-pdf-plan.json',JSON.stringify({kind:'xgo-pdf-helper-plan',note:'Plan only — no PDF was edited or merged.',docs:cleanDocs(docs)},null,2),'application/json');$('planMsg').textContent='Plan exported as JSON.'});
+$('exportRename').addEventListener('click',()=>{download('xgo-pdf-rename-list.txt',renameText(docs));$('renameMsg').textContent='Rename list exported. Rename the actual files yourself.'});
+$('copyRename').addEventListener('click',async()=>{
+  const text=renameText(docs);
+  try{await navigator.clipboard.writeText(text);$('renameMsg').textContent='Rename list copied.'}
+  catch(e){$('renameMsg').textContent='Copy was blocked by the browser — use Export rename list instead.'}
+});
+$('exportJson').addEventListener('click',()=>{download('xgo-pdf-helper-backup.json',JSON.stringify(cleanDocs(docs),null,2),'application/json');$('dataMsg').textContent='Backup exported as JSON.'});
+$('exportNotes').addEventListener('click',()=>{download('xgo-pdf-notes.txt',notesText(docs));$('dataMsg').textContent='Notes exported as text.'});
+$('exportTxt2').addEventListener('click',()=>{download('xgo-pdf-plan.txt',planText(docs));$('dataMsg').textContent='Plan exported as text.'});
+$('importBtn').addEventListener('click',()=>{
+  try{const parsed=JSON.parse($('importText').value);docs=cleanDocs(Array.isArray(parsed)?parsed:parsed.docs);save();$('dataMsg').textContent='Imported '+docs.length+' documents.'}
+  catch(e){$('dataMsg').textContent='That JSON did not parse — nothing changed.'}
+});
+$('clearBtn').addEventListener('click',()=>{
+  if(confirm('Delete all entries on this device? Your actual PDF files are untouched.')){docs=[];save();$('dataMsg').textContent='All entries deleted from this device.'}
+});
+render();
+go('home');
+</script></body></html>
